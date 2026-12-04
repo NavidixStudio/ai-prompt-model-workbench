@@ -7,7 +7,7 @@ sdk: static
 app_file: index.html
 pinned: false
 license: mit
-short_description: Offline-first AI prompt builder, 337+ 2026 model finder & BPE token cost calculator
+short_description: AI Prompt Builder, 337+ 2026 Model Finder & Token Estimator
 tags:
   - prompt-engineering
   - llm-calculator

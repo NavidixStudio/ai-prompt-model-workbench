@@ -19,13 +19,15 @@ tags:
   - veo
 ---
 
+> **🚀 Newer Flagship Successor Available:** Looking for our redesigned **480p–4K Video, 4K Photo, Dubbing & Live OpenRouter Reverse-Budget Calculator** (with the 64% 4K upscale savings hack & PNG client receipts)? Check out **[`NavidixStudio/ai-production-budget-calculator`](https://github.com/NavidixStudio/ai-production-budget-calculator)** or launch the live web app at **[navidixstudio.com/en/ai-cost-calculator.html](https://navidixstudio.com/en/ai-cost-calculator.html)**!
+
 <div align="center">
 
 # AI Prompt Builder, 337+ Model Finder & Token Cost Estimator
 
-**A zero-dependency, single-file MIT open-source web app for prompt engineering, live 2026 frontier model selection, and multilingual BPE token & API cost budgeting — gifted to the GitHub & Hugging Face community by [Navidix Studio](https://navidixstudio.com/en/ai-prompt-builder.html).**
+**A zero-dependency, single-file MIT open-source web app for prompt engineering, live 2026 frontier model selection, and multilingual BPE token & API cost budgeting — gifted to the GitHub & Hugging Face community by [Navidix Studio](https://navidixstudio.com/en/ai-cost-calculator.html).**
 
-[![Live Canonical App](https://img.shields.io/badge/Live_Web_App-navidixstudio.com-E5202A?style=for-the-badge)](https://navidixstudio.com/en/ai-prompt-builder.html)
+[![Flagship Successor](https://img.shields.io/badge/New_Flagship_Tool-AI_Production_Budget_Calculator-E5202A?style=for-the-badge)](https://github.com/NavidixStudio/ai-production-budget-calculator)
 [![Models Catalog](https://img.shields.io/badge/Verified_2026_Models-337_Models_·_35_Labs-63E2B7?style=for-the-badge)](./models.json)
 [![Zero Build](https://img.shields.io/badge/Offline_HTML-Zero_Dependencies-7DD3FC?style=for-the-badge)](./index.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-FCD34D?style=for-the-badge)](./LICENSE)
